@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+
+  <url>
+    <loc>https://airaxissolutions.netlify.app/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="en-IN" href="https://airaxissolutions.netlify.app/"/>
+    <image:image>
+      <image:loc>https://airaxissolutions.netlify.app/logo.png</image:loc>
+      <image:caption>AIR AXIS SOLUTIONS — HVAC Service &amp; AMC Experts, Rajkot</image:caption>
+      <image:title>AIR AXIS SOLUTIONS Logo</image:title>
+    </image:image>
+  </url>
+
+</urlset>
